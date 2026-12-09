@@ -1,0 +1,13 @@
+ok 
+
+1. crear un viruz que permita moverse entre windows. (PHP2SHELL, NODE2SHELL, eternal blue & eternal romance ect)
+
+2. Modificar el software de mineria de monero, para que
+ 1. No sea detectado por los antiviruz
+ 2. Cambiar su icono, nombre, modificarlo un poco ect
+ 3. Hacer que paresca del sistema operativo windows
+ 4. Por definir
+
+3. Empaquetar todo eso dentro de un software legitimo o crear uno
+
+4. Ponerla en otra PC
