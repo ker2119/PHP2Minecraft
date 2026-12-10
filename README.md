@@ -2,7 +2,6 @@
 
 **Informaciones**
 
-Lengaje a utilizar C++
+Lengaje a utilizar c++/python/bat
 
 Ejecutables: Nmap
-

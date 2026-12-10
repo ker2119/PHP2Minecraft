@@ -1,0 +1,12 @@
+
+[X] PHP2SHEL
+[] NODE2SHELL
+[] Path travessal y Log Injection
+[X] Eternal Romance
+[] Apache (Algunos RCE)
+[] EternalBlue
+[] SMBGhost
+[] CVE-2011-3284 
+[] Website vulneabilidades comunes (Sql injection,  XXE, XSS ect)
+[] NemesIIS (Optional)
+[] Windows Search Component
