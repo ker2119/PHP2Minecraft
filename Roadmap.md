@@ -13,6 +13,7 @@ ok
 [] Website vulneabilidades comunes (Sql injection,  XXE, XSS ect)
 [] NemesIIS (Optional)
 [] Windows Search Component
+  2. Poner el comando para que se replique
 
 2. Modificar el software de mineria de monero, para que
  1. No sea detectado por los antiviruz
@@ -22,4 +23,5 @@ ok
 
 3. Empaquetar todo eso dentro de un software legitimo o crear uno
 
+4. Ponerla en otra PC
 4. Ponerla en otra PC

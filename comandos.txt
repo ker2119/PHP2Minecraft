@@ -1,0 +1,3 @@
+x86_64-w64-mingw32-windres recurso.rc -O coff -o recurso.o
+
+x86_64-w64-mingw32-g++ main.cpp recurso.o -o programa.exe -static-libgcc -static-libstdc++
